@@ -2,7 +2,7 @@ Welcome to the flask-template-project wiki!
 
 
 
-# FAQ
+# FAQ's
 
 **Q:** While installing **requirements.txt** I had a problem with **cffi**. What should I do?
 
