@@ -1,6 +1,4 @@
-# Manager Commands
-
-## Creating an admin user
+### Creating an admin user
 
 ```shell
 (flask-template-project) $ python manage.py create-user --help
