@@ -55,3 +55,6 @@ $ pip install bcrypt
 
 biggest issue was with base64 formating stiring.. it only hadles byte representation instead of str
 so we ned to encode in bytes and decode after so we can
+
+
+https://docs.python.org/2/library/2to3.html
